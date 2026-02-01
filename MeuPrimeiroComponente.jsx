@@ -1,0 +1,7 @@
+function MeuPrimeiroComponente() {
+    return(
+        <h2>Meu primeiro componente!</h2>
+    );
+}
+
+export default MeuPrimeiroComponente;
